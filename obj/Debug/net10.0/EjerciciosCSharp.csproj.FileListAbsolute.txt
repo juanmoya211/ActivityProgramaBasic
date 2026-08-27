@@ -1,0 +1,14 @@
+C:\ActivityProgramaBasic\codigo\EjerciciosCSharp\bin\Debug\net10.0\EjerciciosCSharp.exe
+C:\ActivityProgramaBasic\codigo\EjerciciosCSharp\bin\Debug\net10.0\EjerciciosCSharp.deps.json
+C:\ActivityProgramaBasic\codigo\EjerciciosCSharp\bin\Debug\net10.0\EjerciciosCSharp.runtimeconfig.json
+C:\ActivityProgramaBasic\codigo\EjerciciosCSharp\bin\Debug\net10.0\EjerciciosCSharp.dll
+C:\ActivityProgramaBasic\codigo\EjerciciosCSharp\bin\Debug\net10.0\EjerciciosCSharp.pdb
+C:\ActivityProgramaBasic\codigo\EjerciciosCSharp\obj\Debug\net10.0\EjerciciosCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\ActivityProgramaBasic\codigo\EjerciciosCSharp\obj\Debug\net10.0\EjerciciosCSharp.AssemblyInfoInputs.cache
+C:\ActivityProgramaBasic\codigo\EjerciciosCSharp\obj\Debug\net10.0\EjerciciosCSharp.AssemblyInfo.cs
+C:\ActivityProgramaBasic\codigo\EjerciciosCSharp\obj\Debug\net10.0\EjerciciosCSharp.csproj.CoreCompileInputs.cache
+C:\ActivityProgramaBasic\codigo\EjerciciosCSharp\obj\Debug\net10.0\EjerciciosCSharp.dll
+C:\ActivityProgramaBasic\codigo\EjerciciosCSharp\obj\Debug\net10.0\refint\EjerciciosCSharp.dll
+C:\ActivityProgramaBasic\codigo\EjerciciosCSharp\obj\Debug\net10.0\EjerciciosCSharp.pdb
+C:\ActivityProgramaBasic\codigo\EjerciciosCSharp\obj\Debug\net10.0\EjerciciosCSharp.genruntimeconfig.cache
+C:\ActivityProgramaBasic\codigo\EjerciciosCSharp\obj\Debug\net10.0\ref\EjerciciosCSharp.dll
